@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD for short, is a data set that is used by shareware authors to disseminate information to anyone interested in their software products. To find out more go to http://www.asp-shareware.org/pad</MASTER_PAD_INFO>
+    <MASTER_PAD_VERSION_INFO_URL>https://dictation.ackerworks.com/recount-pad.xml</MASTER_PAD_VERSION_INFO_URL>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Ackerworks</Company_Name>
+    <Address_1></Address_1>
+    <Address_2></Address_2>
+    <City_Town>Austin</City_Town>
+    <State_Province>Texas</State_Province>
+    <Zip_Postal_Code></Zip_Postal_Code>
+    <Country>USA</Country>
+    <Company_WebSite_URL>https://dictation.ackerworks.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Keith</Author_First_Name>
+      <Author_Last_Name>Acker</Author_Last_Name>
+      <Author_Email>support@ackerworks.com</Author_Email>
+      <Contact_First_Name>Keith</Contact_First_Name>
+      <Contact_Last_Name>Acker</Contact_Last_Name>
+      <Contact_Email>support@ackerworks.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>support@ackerworks.com</Sales_Email>
+      <Support_Email>support@ackerworks.com</Support_Email>
+      <General_Email>support@ackerworks.com</General_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Recount</Program_Name>
+    <Program_Version>0.3.1</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>28</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>29.99</Program_Cost_Dollars>
+    <Program_Cost_Other_Code></Program_Cost_Other_Code>
+    <Program_Cost_Other></Program_Cost_Other>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>Win10,Win11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Version 0.3.1. The licence check uses the Ackerworks licence server. Extract the zip and run recount.exe with the included library files in the same folder.</Program_Change_Info>
+    <Program_Specific_Category>Voice Recognition</Program_Specific_Category>
+    <Program_Category_Class>Desktop::Multimedia::Audio</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 or Windows 11, 64-bit. A microphone. About 300 MB of disk space after extraction.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>249479312</File_Size_Bytes>
+      <File_Size_K>243632</File_Size_K>
+      <File_Size_MB>237.95</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>Y</Has_Expire_Info>
+      <Expire_Count>14</Expire_Count>
+      <Expire_Based_On>Days</Expire_Based_On>
+      <Expire_Other_Info>Fourteen-day trial, then dictation takes are limited to ten seconds until a licence key is entered.</Expire_Other_Info>
+      <Expire_Month></Expire_Month>
+      <Expire_Day></Expire_Day>
+      <Expire_Year></Expire_Year>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>dictation, speech to text, transcription, windows, offline</Keywords>
+      <Char_Desc_45>Local Windows dictation</Char_Desc_45>
+      <Char_Desc_80>Local Windows dictation. The recording stays on the PC.</Char_Desc_80>
+      <Char_Desc_250>Recount is voice dictation for Windows. A speech model on the computer turns speech into text, and the recording is not uploaded. Fourteen-day trial, then a one-time licence.</Char_Desc_250>
+      <Char_Desc_450>Recount is voice dictation for Windows 10 and 11. Speech is transcribed by a model on the computer, so the recording is not uploaded. Extract the zip and run recount.exe with the included library files beside it. A 14-day trial is included. After the trial, a one-time licence is $29.99 for two machines. The current build is not code-signed.</Char_Desc_450>
+      <Char_Desc_2000>Recount is voice dictation for Windows 10 and 11. A speech model on the computer turns the recording into text, and the audio is not uploaded. The download is a zip. Extract it and run recount.exe with the included DLL files in the same folder. No administrator rights are needed. A 14-day trial is included. After the trial, each dictation is limited to ten seconds until a licence key is entered. The licence is a one-time purchase of $29.99 and activates two machines. The current build is not code-signed, so Windows may warn before the program starts. Product page: https://dictation.ackerworks.com/</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://dictation.ackerworks.com/</Application_Info_URL>
+      <Application_Order_URL>https://dictation.ackerworks.com/</Application_Order_URL>
+      <Application_Screenshot_URL>https://dictation.ackerworks.com/og.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://dictation.ackerworks.com/recount-logo-512.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://dictation.ackerworks.com/recount-pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/VDC-Austin-KA/Recount/releases/download/v0.3.1/Recount-0.3.1-windows.zip</Primary_Download_URL>
+      <Secondary_Download_URL>https://dictation.ackerworks.com/</Secondary_Download_URL>
+      <Additional_Download_URL_1></Additional_Download_URL_1>
+      <Additional_Download_URL_2></Additional_Download_URL_2>
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>https://dictation.ackerworks.com/terms</Distribution_Permissions>
+    <EULA>https://dictation.ackerworks.com/terms</EULA>
+  </Permissions>
+</XML_DIZ_INFO>

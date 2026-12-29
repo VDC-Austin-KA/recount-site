@@ -6,7 +6,7 @@
  *
  * Deploy:  npx wrangler deploy
  *
- * Serves recount.ackerworks.com.
+ * Serves dictation.ackerworks.com.
  *
  * The custom_domain route makes Cloudflare create the DNS record and
  * certificate automatically, which only works while the ackerworks.com zone is
@@ -24,13 +24,8 @@
     "not_found_handling": "404-page"
   },
 
-  // The product takes the apex now; the resume moved to resume.ackerworks.com. Both
-  // hostnames are listed so an existing link to either keeps working.
-  "routes": [
-    { "pattern": "ackerworks.com", "custom_domain": true },
-    { "pattern": "www.ackerworks.com", "custom_domain": true },
-    { "pattern": "recount.ackerworks.com", "custom_domain": true }
-  ],
+  // ackerworks.com now sells Recount for Navisworks (../storefront); the dictation app lives here.
+  "routes": [{ "pattern": "dictation.ackerworks.com", "custom_domain": true }],
 
   // Publishes to *.workers.dev too, so the page can be previewed before the
   // subdomain is pointed at it.

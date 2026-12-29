@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ackerworks.com/sitemap.xml
+Sitemap: https://dictation.ackerworks.com/sitemap.xml
