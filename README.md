@@ -18,7 +18,7 @@ docs/
 **No CI, no Actions, no secrets.** Pushing to `main` is the deploy: GitHub Pages serves
 `docs/` straight from the branch using its legacy builder, which runs no Actions job.
 
-Live at https://ackerworks.com/ and https://vdc-austin-ka.github.io/recount-site/
+Live at https://dictation.ackerworks.com/ and https://vdc-austin-ka.github.io/recount-site/
 
 For the custom domain, run it yourself when you want it — also no CI:
 
